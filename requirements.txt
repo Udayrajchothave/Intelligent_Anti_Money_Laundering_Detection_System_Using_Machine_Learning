@@ -1,0 +1,12 @@
+kagglehub
+pandas
+numpy
+scikit-learn
+Logistic Regression
+Decision Tree
+KNN
+Random Forest
+Gradient Boosting
+imbalanced-learn
+matplotlib
+seaborn
