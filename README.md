@@ -1,0 +1,2 @@
+# Intelligent_Anti_Money_Laundering_Detection_System_Using_Machine_Learning
+Machine learning pipeline to detect suspicious financial transactions and money laundering patterns on imbalanced tabular transaction data.
