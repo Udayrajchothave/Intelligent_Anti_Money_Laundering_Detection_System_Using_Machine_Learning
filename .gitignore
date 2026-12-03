@@ -1,0 +1,17 @@
+# Datasets and large artifacts
+*.csv
+*.parquet
+*.pkl
+*.joblib
+
+# Python & Jupyter / Colab
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
